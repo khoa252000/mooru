@@ -1,0 +1,6 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "outputDirectory": "privacy-site",
+  "cleanUrls": true,
+  "trailingSlash": false
+}

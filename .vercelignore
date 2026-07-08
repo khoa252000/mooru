@@ -1,0 +1,6 @@
+# .vercelignore — allowlist: only the public static site is uploaded to Vercel.
+# Everything at repo root is ignored, then privacy-site/ (and vercel.json) are re-included.
+# This keeps the extension source, docs, agent memory, and store/business notes off Vercel.
+/*
+!/privacy-site/
+!/vercel.json
