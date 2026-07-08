@@ -25,7 +25,7 @@ the developer.
 
 The Extension lets you save your open browser tabs into named sessions and restore
 them later, search and organize sessions, and export or import your data as JSON. Saved
-data is stored locally in your browser. See the [Privacy Policy](https://project-shym1.vercel.app/)
+data is stored locally in your browser. See the [Privacy Policy](https://mooru.vercel.app/)
 for details on what is stored and how.
 
 We may add, change, or remove features over time. We aim to keep the core promise —
@@ -57,7 +57,7 @@ You own the tabs, sessions, and backups you create. Your local data stays on you
 device unless you explicitly enable an opt-in feature (such as future Pro cloud sync)
 that transmits it. You are responsible for keeping your own backups (the Extension
 provides JSON export for this purpose). Our handling of your data is described in the
-[Privacy Policy](https://project-shym1.vercel.app/), which is incorporated into these
+[Privacy Policy](https://mooru.vercel.app/), which is incorporated into these
 Terms by reference.
 
 ## 5. Acceptable use

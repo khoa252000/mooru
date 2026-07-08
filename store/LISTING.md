@@ -60,5 +60,5 @@ Productivity
 - Icons 16/32/48/128 px
 - 3–5 screenshots (1280×800): save, restore, search, export
 - Optional promo tile 440×280 + demo video
-- Privacy policy URL: https://project-shym1.vercel.app/ (source: `privacy-site/`, content mirrors `docs/PRIVACY.md`)
-- Terms of Service / EULA URL: https://project-shym1.vercel.app/terms.html (source: `privacy-site/terms.html`, content mirrors `docs/TERMS.md`); deploy alongside the privacy page
+- Privacy policy URL: https://mooru.vercel.app/ (source: `privacy-site/`, content mirrors `docs/PRIVACY.md`)
+- Terms of Service / EULA URL: https://mooru.vercel.app/terms (source: `privacy-site/terms.html`, content mirrors `docs/TERMS.md`; Vercel `cleanUrls` serves it at `/terms`)
