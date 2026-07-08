@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <link rel="stylesheet" href="options.css" />
+    <title>Mooru — Options</title>
+  </head>
+  <body>
+    <main class="page">
+      <header class="page-head">
+        <h1>Mooru</h1>
+        <span id="planBadge" class="badge">Free</span>
+      </header>
+
+      <section class="card">
+        <h2>Plan</h2>
+        <p id="planStatus" class="status">Free plan.</p>
+        <p id="graceNote" class="note" hidden></p>
+        <p id="freeLimit" class="note"></p>
+        <button id="upgradeBtn" class="btn btn-primary">Upgrade to Pro — $5/mo</button>
+        <p class="note">
+          Pro adds unlimited sessions, cloud sync, and scheduled auto-backup. Your saved tabs are
+          always free to keep and export.
+        </p>
+      </section>
+
+      <section class="card">
+        <h2>Appearance</h2>
+        <label class="field">
+          <span>Theme</span>
+          <select id="theme">
+            <option value="system">System</option>
+            <option value="light">Light</option>
+            <option value="dark">Dark</option>
+          </select>
+        </label>
+      </section>
+
+      <section class="card">
+        <h2>Backup</h2>
+        <p class="note">Export a JSON backup anytime. Importing always merges — it never overwrites.</p>
+        <div class="row">
+          <button id="exportBtn" class="btn btn-ghost">Export backup</button>
+          <button id="importBtn" class="btn btn-ghost">Import backup</button>
+          <input id="importFile" type="file" accept="application/json" hidden />
+        </div>
+      </section>
+
+      <section class="card">
+        <h2>Privacy</h2>
+        <p class="note">
+          Mooru stores your sessions locally on this device. It requests only the
+          <code>tabs</code>, <code>storage</code>, and <code>alarms</code> permissions
+          (<code>alarms</code> clears the toolbar badge reliably; it collects no data).
+        </p>
+        <!--
+          Privacy policy link intentionally omitted until the policy is hosted at
+          a real public URL (see docs/PRIVACY.md). Do NOT ship a placeholder link
+          (e.g. github.com) — Chrome Web Store requires a genuine privacy URL.
+          The /cws-publish checklist re-adds this anchor with the live URL.
+        -->
+        <p class="note">
+          Mooru collects nothing remotely. The full privacy policy is published with
+          the Chrome Web Store listing.
+        </p>
+      </section>
+
+      <p id="status" class="toast" role="status" aria-live="polite" hidden></p>
+    </main>
+
+    <script type="module" src="options.js"></script>
+  </body>
+</html>

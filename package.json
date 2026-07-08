@@ -1,0 +1,11 @@
+{
+  "name": "mooru",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Mooru — Tab & Session Manager Chrome extension. Dev tooling only; the shipped extension has NO dependencies and NO build step.",
+  "type": "module",
+  "scripts": {
+    "test": "node --test \"test/**/*.test.js\"",
+    "icons": "python3 tools/make_icons.py"
+  }
+}

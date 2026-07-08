@@ -1,0 +1,2 @@
+- [Mooru Project Invariants & Bug Patterns](project-mooru-invariants.md) — Core reliability rules, recurring bug patterns, test coverage gaps, docs-sync failures found in first full audit
+- [Developer Profile](user-developer-profile.md) — Solo founder, strong MV3/async skills, Vietnamese comms, data-safety priority

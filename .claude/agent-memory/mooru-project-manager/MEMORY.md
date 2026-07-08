@@ -1,0 +1,1 @@
+- [Project status snapshot](project_status_2026-06.md) — bug-loop + SEO-loop state, release gates, what blocks publish (user TODOs)

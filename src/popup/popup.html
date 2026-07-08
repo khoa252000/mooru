@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <link rel="stylesheet" href="popup.css" />
+    <title>Mooru</title>
+  </head>
+  <body>
+    <header class="bar">
+      <div class="brand">
+        <span class="wordmark">Mooru</span>
+        <span id="proBadge" class="badge" hidden aria-label="Pro plan">Pro</span>
+      </div>
+      <div class="bar-actions">
+        <button id="saveBtn" class="btn btn-primary" title="Save all tabs">Save tabs</button>
+        <button id="saveCloseBtn" class="btn btn-ghost" title="Save all tabs, then close them">
+          Save &amp; close
+        </button>
+      </div>
+    </header>
+
+    <div class="searchbar">
+      <div class="search-field">
+        <input
+          id="search"
+          type="search"
+          placeholder="Search saved tabs…"
+          aria-label="Search saved tabs"
+          autocomplete="off"
+        />
+        <button id="clearSearch" class="search-clear" aria-label="Clear search" hidden>✕</button>
+      </div>
+      <span id="resultCount" class="result-count" aria-live="polite"></span>
+    </div>
+
+    <main id="list" class="list" aria-busy="false">
+      <!-- session cards / states injected here -->
+    </main>
+
+    <!-- Paywall / upsell panel (hidden by default) -->
+    <div id="paywall" class="paywall" hidden role="dialog" aria-modal="true" aria-labelledby="paywallTitle">
+      <div class="paywall-card">
+        <button id="paywallClose" class="paywall-close" aria-label="Close paywall">✕</button>
+        <h2 id="paywallTitle">Upgrade to Mooru Pro</h2>
+        <p class="paywall-sub">Your saved tabs are always safe and exportable — Pro adds:</p>
+        <ul class="paywall-features">
+          <li><strong>Unlimited sessions</strong> — no save limit.</li>
+          <li><strong>Cloud sync</strong> — your sessions on every device.</li>
+          <li><strong>Auto-backup</strong> — scheduled, hands-off safety.</li>
+        </ul>
+        <button id="upgradeBtn" class="btn btn-primary btn-block">Upgrade — $5/mo</button>
+        <p class="paywall-note">No checkout yet — this is an early build. Your data stays free forever.</p>
+      </div>
+    </div>
+
+    <footer class="footer">
+      <button id="exportBtn" class="btn btn-quiet">Export</button>
+      <button id="importBtn" class="btn btn-quiet">Import</button>
+      <input id="importFile" type="file" accept="application/json" hidden />
+      <span id="shortcutHint" class="shortcut-hint" title="This shortcut saves the current window without opening this popup" hidden>
+        <kbd id="shortcutKbd"></kbd> quick-save
+      </span>
+      <span class="footer-spacer"></span>
+      <span id="freeSlots" class="free-slots" aria-live="polite" aria-atomic="true"></span>
+      <button id="optionsBtn" class="btn btn-icon" aria-label="Options" title="Options">⚙</button>
+    </footer>
+
+    <div id="toast" class="toast" role="status" aria-live="polite" hidden></div>
+
+    <script type="module" src="popup.js"></script>
+  </body>
+</html>

@@ -1,0 +1,1 @@
+- [Persona Archetypes for Mooru](persona_archetypes_mooru.md) — 8 core user types (power user, skeptic, casual, a11y, privacy, price-sensitive, keyboard enthusiast, occasional) and recurring UX friction patterns

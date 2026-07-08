@@ -1,0 +1,137 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png" />
+  <link rel="icon" type="image/png" sizes="16x16" href="favicon-16.png" />
+  <link rel="apple-touch-icon" href="apple-touch-icon.png" />
+  <title>Privacy Policy — Mooru</title>
+  <meta name="description" content="Privacy policy for Mooru, a Chrome extension that saves and restores your browser tabs. Your data stays on your device." />
+  <style>
+    :root {
+      --bg: #ffffff;
+      --fg: #1a1a1a;
+      --muted: #666;
+      --accent: #2563eb;
+      --border: #e5e7eb;
+      --card: #f9fafb;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #0f1115;
+        --fg: #e8e8e8;
+        --muted: #9aa0a6;
+        --accent: #6ea8fe;
+        --border: #262a31;
+        --card: #161922;
+      }
+    }
+    * { box-sizing: border-box; }
+    html { -webkit-text-size-adjust: 100%; }
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--fg);
+      font: 16px/1.65 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    }
+    main {
+      max-width: 720px;
+      margin: 0 auto;
+      padding: 48px 24px 80px;
+    }
+    header { margin-bottom: 32px; }
+    h1 { font-size: 2rem; margin: 0 0 6px; letter-spacing: -0.02em; }
+    .updated { color: var(--muted); font-size: 0.9rem; margin: 0; }
+    h2 {
+      font-size: 1.2rem;
+      margin: 36px 0 10px;
+      padding-top: 8px;
+    }
+    p, li { color: var(--fg); }
+    a { color: var(--accent); }
+    .summary {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 16px 20px;
+      margin: 8px 0 0;
+    }
+    ul { padding-left: 1.25rem; }
+    li { margin: 6px 0; }
+    code {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 6px;
+      padding: 1px 6px;
+      font-size: 0.9em;
+    }
+    footer {
+      margin-top: 48px;
+      padding-top: 20px;
+      border-top: 1px solid var(--border);
+      color: var(--muted);
+      font-size: 0.9rem;
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <h1>Privacy Policy — Mooru</h1>
+      <p class="updated">Last updated: June 29, 2026</p>
+    </header>
+
+    <section class="summary">
+      <p style="margin:0">
+        Mooru saves your browser tabs so you can restore them later.
+        <strong>Your data stays on your device.</strong>
+        We do not sell or share your data with anyone.
+      </p>
+    </section>
+
+    <h2>What we store</h2>
+    <ul>
+      <li>Saved sessions: page URLs, titles, and favicons of tabs you choose to save.</li>
+      <li>Stored locally in your browser via <code>chrome.storage.local</code>.</li>
+    </ul>
+
+    <h2>What we do NOT do</h2>
+    <ul>
+      <li>We do not collect browsing history beyond tabs you explicitly save.</li>
+      <li>We do not sell, rent, or share your data with third parties.</li>
+      <li>We do not serve ads or inject content into web pages.</li>
+      <li>We do not use analytics that identify you (the current version collects nothing remotely).</li>
+    </ul>
+
+    <h2>Permissions and why</h2>
+    <ul>
+      <li><strong>tabs:</strong> to read the URL/title of your open tabs (to save them) and open them (to restore).</li>
+      <li><strong>storage:</strong> to save your sessions locally.</li>
+      <li><strong>alarms:</strong> to reliably clear the toolbar badge after a save, even if the browser puts the extension to sleep. It collects no data.</li>
+    </ul>
+
+    <h2>Pro cloud sync (future, opt-in)</h2>
+    <p>
+      If you enable Pro cloud sync, your saved sessions will be sent to and stored on our server
+      <strong>only to sync across your devices</strong>, tied to your account. You can disable sync
+      and delete your synced data at any time. We still never sell or share it.
+      (This section becomes active when cloud sync ships.)
+    </p>
+
+    <h2>Data deletion</h2>
+    <p>
+      Uninstalling the extension removes locally stored data. For Pro sync data, request deletion
+      in-app or by contacting support.
+    </p>
+
+    <h2>Contact</h2>
+    <p>Support: <a href="mailto:dangkhoa2520ss@gmail.com">dangkhoa2520ss@gmail.com</a></p>
+
+    <footer>
+      Mooru — Tab &amp; Session Manager. This policy applies to the Mooru Chrome extension.
+      &middot; <a href="terms.html">Terms of Service</a>
+    </footer>
+  </main>
+</body>
+</html>
