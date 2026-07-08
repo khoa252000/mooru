@@ -1,0 +1,259 @@
+{
+  "app": "Mooru",
+  "version": 1,
+  "exportedAt": 1783493613291,
+  "sessions": [
+    {
+      "id": "demo-1-1783493313291",
+      "name": "Work — Q3 launch plan",
+      "createdAt": 1783493313291,
+      "tabs": [
+        {
+          "url": "https://docs.google.com/document/d/1/edit",
+          "title": "Q3 Launch Brief — Google Docs",
+          "favIconUrl": "https://www.google.com/s2/favicons?domain=docs.google.com&sz=64"
+        },
+        {
+          "url": "https://www.notion.so/Launch-checklist",
+          "title": "Launch checklist — Notion",
+          "favIconUrl": "https://www.google.com/s2/favicons?domain=www.notion.so&sz=64"
+        },
+        {
+          "url": "https://linear.app/team/active",
+          "title": "Active cycle — Linear",
+          "favIconUrl": "https://www.google.com/s2/favicons?domain=linear.app&sz=64"
+        },
+        {
+          "url": "https://www.figma.com/file/launch",
+          "title": "Launch assets — Figma",
+          "favIconUrl": "https://www.google.com/s2/favicons?domain=www.figma.com&sz=64"
+        },
+        {
+          "url": "https://calendar.google.com/",
+          "title": "Calendar — This week",
+          "favIconUrl": "https://www.google.com/s2/favicons?domain=calendar.google.com&sz=64"
+        },
+        {
+          "url": "https://mail.google.com/mail/u/0/",
+          "title": "Inbox (12) — Gmail",
+          "favIconUrl": "https://www.google.com/s2/favicons?domain=mail.google.com&sz=64"
+        },
+        {
+          "url": "https://app.slack.com/client/T/C",
+          "title": "#launch — Slack",
+          "favIconUrl": "https://www.google.com/s2/favicons?domain=app.slack.com&sz=64"
+        },
+        {
+          "url": "https://sheets.google.com/spreadsheets/d/2",
+          "title": "Budget Q3 — Google Sheets",
+          "favIconUrl": "https://www.google.com/s2/favicons?domain=sheets.google.com&sz=64"
+        }
+      ]
+    },
+    {
+      "id": "demo-2-1783482813291",
+      "name": "React + TypeScript deep dive",
+      "createdAt": 1783482813291,
+      "tabs": [
+        {
+          "url": "https://react.dev/learn",
+          "title": "Quick Start — React",
+          "favIconUrl": "https://www.google.com/s2/favicons?domain=react.dev&sz=64"
+        },
+        {
+          "url": "https://www.typescriptlang.org/docs/",
+          "title": "Documentation — TypeScript",
+          "favIconUrl": "https://www.google.com/s2/favicons?domain=www.typescriptlang.org&sz=64"
+        },
+        {
+          "url": "https://developer.mozilla.org/en-US/docs/Web/API",
+          "title": "Web APIs — MDN",
+          "favIconUrl": "https://www.google.com/s2/favicons?domain=developer.mozilla.org&sz=64"
+        },
+        {
+          "url": "https://github.com/facebook/react/pull/28000",
+          "title": "feat: … by contributor · Pull Request — GitHub",
+          "favIconUrl": "https://www.google.com/s2/favicons?domain=github.com&sz=64"
+        },
+        {
+          "url": "https://stackoverflow.com/questions/tagged/reactjs",
+          "title": "Newest 'reactjs' Questions — Stack Overflow",
+          "favIconUrl": "https://www.google.com/s2/favicons?domain=stackoverflow.com&sz=64"
+        },
+        {
+          "url": "https://vitejs.dev/guide/",
+          "title": "Getting Started — Vite",
+          "favIconUrl": "https://www.google.com/s2/favicons?domain=vitejs.dev&sz=64"
+        },
+        {
+          "url": "https://www.npmjs.com/package/zod",
+          "title": "zod — npm",
+          "favIconUrl": "https://www.google.com/s2/favicons?domain=www.npmjs.com&sz=64"
+        },
+        {
+          "url": "https://tanstack.com/query/latest",
+          "title": "TanStack Query",
+          "favIconUrl": "https://www.google.com/s2/favicons?domain=tanstack.com&sz=64"
+        },
+        {
+          "url": "https://web.dev/articles/",
+          "title": "Articles — web.dev",
+          "favIconUrl": "https://www.google.com/s2/favicons?domain=web.dev&sz=64"
+        }
+      ]
+    },
+    {
+      "id": "demo-3-1783464813291",
+      "name": "Japan trip 🗾",
+      "createdAt": 1783464813291,
+      "tabs": [
+        {
+          "url": "https://www.booking.com/city/jp/kyoto.html",
+          "title": "Kyoto hotels — Booking.com",
+          "favIconUrl": "https://www.google.com/s2/favicons?domain=www.booking.com&sz=64"
+        },
+        {
+          "url": "https://www.airbnb.com/s/Tokyo--Japan",
+          "title": "Tokyo stays — Airbnb",
+          "favIconUrl": "https://www.google.com/s2/favicons?domain=www.airbnb.com&sz=64"
+        },
+        {
+          "url": "https://www.google.com/maps/place/Kyoto",
+          "title": "Kyoto — Google Maps",
+          "favIconUrl": "https://www.google.com/s2/favicons?domain=www.google.com&sz=64"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Kyoto",
+          "title": "Kyoto — Wikipedia",
+          "favIconUrl": "https://www.google.com/s2/favicons?domain=en.wikipedia.org&sz=64"
+        },
+        {
+          "url": "https://www.japan-guide.com/e/e2164.html",
+          "title": "Japan Rail Pass — japan-guide.com",
+          "favIconUrl": "https://www.google.com/s2/favicons?domain=www.japan-guide.com&sz=64"
+        },
+        {
+          "url": "https://www.reddit.com/r/JapanTravel/",
+          "title": "r/JapanTravel",
+          "favIconUrl": "https://www.google.com/s2/favicons?domain=www.reddit.com&sz=64"
+        },
+        {
+          "url": "https://www.tripadvisor.com/Tourism-Kyoto",
+          "title": "Kyoto Tourism — Tripadvisor",
+          "favIconUrl": "https://www.google.com/s2/favicons?domain=www.tripadvisor.com&sz=64"
+        }
+      ]
+    },
+    {
+      "id": "demo-4-1783407213291",
+      "name": "Reading list",
+      "createdAt": 1783407213291,
+      "tabs": [
+        {
+          "url": "https://news.ycombinator.com/",
+          "title": "Hacker News",
+          "favIconUrl": "https://www.google.com/s2/favicons?domain=news.ycombinator.com&sz=64"
+        },
+        {
+          "url": "https://www.theverge.com/",
+          "title": "The Verge",
+          "favIconUrl": "https://www.google.com/s2/favicons?domain=www.theverge.com&sz=64"
+        },
+        {
+          "url": "https://arstechnica.com/",
+          "title": "Ars Technica",
+          "favIconUrl": "https://www.google.com/s2/favicons?domain=arstechnica.com&sz=64"
+        },
+        {
+          "url": "https://www.nytimes.com/",
+          "title": "The New York Times",
+          "favIconUrl": "https://www.google.com/s2/favicons?domain=www.nytimes.com&sz=64"
+        },
+        {
+          "url": "https://stratechery.com/",
+          "title": "Stratechery by Ben Thompson",
+          "favIconUrl": "https://www.google.com/s2/favicons?domain=stratechery.com&sz=64"
+        },
+        {
+          "url": "https://longform.org/",
+          "title": "Longform",
+          "favIconUrl": "https://www.google.com/s2/favicons?domain=longform.org&sz=64"
+        },
+        {
+          "url": "https://www.wired.com/",
+          "title": "WIRED",
+          "favIconUrl": "https://www.google.com/s2/favicons?domain=www.wired.com&sz=64"
+        }
+      ]
+    },
+    {
+      "id": "demo-5-1783320813291",
+      "name": "Client — Acme rebrand",
+      "createdAt": 1783320813291,
+      "tabs": [
+        {
+          "url": "https://www.figma.com/file/acme",
+          "title": "Acme rebrand — Figma",
+          "favIconUrl": "https://www.google.com/s2/favicons?domain=www.figma.com&sz=64"
+        },
+        {
+          "url": "https://www.dropbox.com/home/Acme",
+          "title": "Acme — Dropbox",
+          "favIconUrl": "https://www.google.com/s2/favicons?domain=www.dropbox.com&sz=64"
+        },
+        {
+          "url": "https://meet.google.com/abc-defg-hij",
+          "title": "Acme sync — Google Meet",
+          "favIconUrl": "https://www.google.com/s2/favicons?domain=meet.google.com&sz=64"
+        },
+        {
+          "url": "https://miro.com/app/board/acme/",
+          "title": "Acme moodboard — Miro",
+          "favIconUrl": "https://www.google.com/s2/favicons?domain=miro.com&sz=64"
+        },
+        {
+          "url": "https://mail.google.com/mail/u/0/#label/Acme",
+          "title": "Acme — Gmail",
+          "favIconUrl": "https://www.google.com/s2/favicons?domain=mail.google.com&sz=64"
+        },
+        {
+          "url": "https://coolors.co/palette",
+          "title": "Acme palette — Coolors",
+          "favIconUrl": "https://www.google.com/s2/favicons?domain=coolors.co&sz=64"
+        }
+      ]
+    },
+    {
+      "id": "demo-6-1783061613291",
+      "name": "Weekend recipes",
+      "createdAt": 1783061613291,
+      "tabs": [
+        {
+          "url": "https://www.seriouseats.com/recipes",
+          "title": "Recipes — Serious Eats",
+          "favIconUrl": "https://www.google.com/s2/favicons?domain=www.seriouseats.com&sz=64"
+        },
+        {
+          "url": "https://cooking.nytimes.com/",
+          "title": "NYT Cooking",
+          "favIconUrl": "https://www.google.com/s2/favicons?domain=cooking.nytimes.com&sz=64"
+        },
+        {
+          "url": "https://www.youtube.com/results?search_query=ramen",
+          "title": "ramen — YouTube",
+          "favIconUrl": "https://www.google.com/s2/favicons?domain=www.youtube.com&sz=64"
+        },
+        {
+          "url": "https://www.allrecipes.com/",
+          "title": "Allrecipes",
+          "favIconUrl": "https://www.google.com/s2/favicons?domain=www.allrecipes.com&sz=64"
+        },
+        {
+          "url": "https://www.bonappetit.com/",
+          "title": "Bon Appétit",
+          "favIconUrl": "https://www.google.com/s2/favicons?domain=www.bonappetit.com&sz=64"
+        }
+      ]
+    }
+  ]
+}

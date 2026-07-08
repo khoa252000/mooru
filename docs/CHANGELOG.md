@@ -10,6 +10,27 @@ and a free-only launch mode with an honest "Pro is coming soon" message. Hardene
 QC bug sweeps (50 bugs verified), full a11y pass, finalized store listing/SEO, hosted
 privacy policy + Terms of Service, and the production icon set.
 
+### Added — store launch prep
+- Store screenshot kit (`store/screenshots/`): a 1280×800 branded marketing
+  `frame.html` (caption + popup slot) plus `render.sh` to produce exact-size
+  PNGs via headless Chrome, and a `README.md` workflow. No dependencies.
+- Demo-data generator `tools/make_demo.py` → `store/demo-backup.json`
+  (6 realistic sessions, 42 tabs) to import for clean, believable screenshots;
+  timestamps are computed at run time so relative-time labels stay fresh.
+- Root `README.md` rewritten as a proper project overview (features, install,
+  permissions, privacy, structure, development, license).
+
+### Changed — hosted legal pages
+- Redesigned the Privacy Policy and Terms pages (`privacy-site/`) on the Mooru
+  design system: shared `style.css`, sticky brand nav, accent callout, permission
+  cards, a Terms table of contents, print styles, light/dark, and `color-mix`
+  fallbacks. Deployed at `https://mooru.vercel.app/` (privacy) and `/terms`.
+- Added `vercel.json` (`outputDirectory: privacy-site`, `cleanUrls`) and
+  `.vercelignore` so only the static legal site is served — the extension source,
+  docs, and internal notes are never uploaded to the host.
+- Updated the hosted URLs from the old preview domain to `mooru.vercel.app`
+  across `store/LISTING.md` and `docs/TERMS.md`.
+
 ### Added — legal
 - Terms of Service & EULA: canonical `docs/TERMS.md` plus a hostable page
   `privacy-site/terms.html` (same style as the privacy page, deployable at
