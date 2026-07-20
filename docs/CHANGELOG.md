@@ -19,6 +19,9 @@ privacy policy + Terms of Service, and the production icon set.
   timestamps are computed at run time so relative-time labels stay fresh.
 - Root `README.md` rewritten as a proper project overview (features, install,
   permissions, privacy, structure, development, license).
+- Options page now links to the live Privacy Policy and Terms of Service
+  (`https://mooru.vercel.app/` and `/terms`), replacing the placeholder note
+  that was held back until a genuine hosted URL existed (closes BUG-016).
 
 ### Changed — hosted legal pages
 - Redesigned the Privacy Policy and Terms pages (`privacy-site/`) on the Mooru
