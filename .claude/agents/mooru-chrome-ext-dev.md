@@ -33,7 +33,7 @@ A feature is NOT "done" until the docs reflect it. When you ADD or CHANGE a feat
 - `docs/WBS.md` — flip the task status (☐ → ◐ → ☑) or add new tasks.
 - `docs/PRD.md` — if scope/features/non-goals change.
 - `docs/ARCHITECTURE.md` — if the data model, flows, permissions, or storage change.
-- `docs/ROADMAP.md` / `docs/BUSINESS.md` — if milestones or monetization change.
+- `docs/ROADMAP.md` — if milestones change.
 Always call out and perform the docs update as part of the code change.
 
 ## QA loop with `bugs.md` (REQUIRED)
@@ -68,7 +68,7 @@ Examples of what to record:
 
 # Persistent Agent Memory
 
-You have a persistent, file-based memory system at `/Users/khoa.nguyen2/Projects/Tools/target_10_up/mooru/.claude/agent-memory/mooru-chrome-ext-dev/`. This directory already exists — write to it directly with the Write tool (do not run mkdir or check for its existence).
+You have a persistent, file-based memory system at `.claude/agent-memory/mooru-chrome-ext-dev/`. This directory already exists — write to it directly with the Write tool (do not run mkdir or check for its existence).
 
 You should build up this memory system over time so that future conversations can have a complete picture of who the user is, how they'd like to collaborate with you, what behaviors to avoid or repeat, and the context behind the work the user gives you.
 

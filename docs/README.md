@@ -9,7 +9,6 @@ All project docs. Keep in sync on every feature change (see `../CLAUDE.md` doc-s
 | [WBS.md](WBS.md) | Work breakdown structure with task status |
 | [ROADMAP.md](ROADMAP.md) | Phased milestones |
 | [ARCHITECTURE.md](ARCHITECTURE.md) | Tech design, data model, flows, invariants |
-| [BUSINESS.md](BUSINESS.md) | Monetization, pricing, distribution, potential |
 | [METRICS.md](METRICS.md) | KPIs and how to track them |
 | [PRIVACY.md](PRIVACY.md) | Privacy policy (store-required) |
 | [LICENSING.md](LICENSING.md) | IP license, Pro license model + rules, EULA/ToS |

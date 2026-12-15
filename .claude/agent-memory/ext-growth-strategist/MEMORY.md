@@ -1,2 +1,0 @@
-- [Project Status](project-status.md) — Mooru pre-launch state as of 2026-06-30: QC near-pass, free-only mode, store not yet submitted
-- [User Profile](user-profile.md) — Solo founder, VN-speaking, low-budget constraint, reply in Vietnamese

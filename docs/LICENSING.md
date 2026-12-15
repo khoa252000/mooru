@@ -11,7 +11,7 @@ Covers three things people conflate: (1) the product/code IP license, (2) the Pr
 ## 2. Pro license model (how paid access works)
 - **Free tier:** core save/restore/search/export — no login required, stored locally.
 - **Pro tier (~$5/mo):** cloud sync, unlimited sessions, scheduled auto-backup.
-- **Provider:** ExtensionPay (Stripe-backed) or a Merchant of Record (Paddle/LemonSqueezy — handles international tax). Decide before launch (see BUSINESS.md tax note).
+- **Provider:** ExtensionPay (Stripe-backed) or a Merchant of Record (Paddle/LemonSqueezy — handles international tax). Decide before launch.
 - **License state lives server-side** with the payment provider (e.g. `extpay.getUser()` returns paid status). The extension does NOT mint its own keys.
 - **Validation flow:** on popup open / feature use → check cached license → refresh from provider in background.
 

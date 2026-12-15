@@ -16,7 +16,6 @@ Heavy browser users keep dozens–hundreds of tabs open (slow machine, fear of c
 Save & restore tabs like the incumbents, but: never lose data, stay fast with thousands of tabs, honest pricing, one-click simple.
 
 ## 5. Goals & success metrics
-- Business goal: **+5M VND/month (~$200)** ≈ 30–40 Pro users at ~$5/mo.
 - Product metrics: install→save activation rate; free→Pro conversion (target 2–5%); zero data-loss incidents; rating ≥ 4.5★.
 
 ## 6. Scope
@@ -57,4 +56,4 @@ Save & restore tabs like the incumbents, but: never lose data, stay fast with th
 - Distribution: a new listing won't rank without a one-time seed launch.
 
 ## 10. Related docs
-WBS → `WBS.md` · Roadmap → `ROADMAP.md` · Architecture → `ARCHITECTURE.md` · Monetization → `BUSINESS.md` · Changes → `CHANGELOG.md`.
+WBS → `WBS.md` · Roadmap → `ROADMAP.md` · Architecture → `ARCHITECTURE.md` · Changes → `CHANGELOG.md`.

@@ -28,7 +28,7 @@ Target: a free user base + review flywheel that ranks the listing in store searc
 Flip `FREE_ONLY_MODE = false`, wire **ExtensionPay** to `freeProvider`, ship Pro value:
 backend on VPS, cross-device sync, unlimited (re-capped for free), scheduled auto-backup.
 The free cap, slot counter, and paywall all return unchanged when the flag flips.
-Target: first paying users; **5M VND/month** (~30–40 Pro users); scale toward $1k–5k/mo if traction holds.
+Target: first paying users.
 
 ## North star
 Reliability reputation ("the tab manager that never loses your tabs") → reviews → store ranking → compounding organic installs.

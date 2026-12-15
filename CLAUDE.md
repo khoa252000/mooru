@@ -7,7 +7,6 @@ Business strategy & the list of rejected directions: see `../EXTENSION_PLAN.md`.
 
 **Mooru** — a Chrome extension (Manifest v3) that saves all open tabs and restores them, built **reliability-first** ("never lose a tab").
 
-- **Goal:** +5M VND/month (~$200) ≈ 30–40 Pro users at ~$5/mo.
 - **Wedge:** OneTab/Toby/Workona lose users' tabs + have bait-and-switch pricing — Mooru never loses tabs, stays fast at scale, prices honestly.
 - **Name:** coined from "moor" (anchor safely); not locked to "tab" → scalable to broader workspace/notes later.
 
@@ -26,7 +25,7 @@ src/storage/        storage.js — single source of truth for all reads/writes
 assets/icons/       extension icons (icon.png source + icon-16/32/48/128.png)
 store/              Chrome Web Store listing assets
 .claude/skills/     project skills: cws-publish, seed-launch
-docs/               PRD, FEASIBILITY, WBS, ROADMAP, ARCHITECTURE, BUSINESS, METRICS, PRIVACY, LICENSING, CHANGELOG, README (index)
+docs/               PRD, FEASIBILITY, WBS, ROADMAP, ARCHITECTURE, METRICS, PRIVACY, LICENSING, CHANGELOG, README (index)
 store/              LISTING.md (Chrome Web Store listing draft)
 ```
 
@@ -59,7 +58,7 @@ Docs live in `docs/`. When you ADD or CHANGE a feature, update docs in the same 
 - `docs/WBS.md` — flip the task status (☐ → ◐ → ☑) or add new tasks.
 - `docs/PRD.md` — if scope / features / non-goals change.
 - `docs/ARCHITECTURE.md` — if data model, flows, permissions, or storage change.
-- `docs/ROADMAP.md` / `docs/BUSINESS.md` — if milestones or monetization change.
+- `docs/ROADMAP.md` — if milestones change.
 
 A feature is **not "done"** until the relevant docs reflect it. Treat docs as part of the code change.
 

@@ -3,7 +3,7 @@
 Consolidated, evidence-based feasibility assessment. Last reviewed: 2026-06-29.
 
 ## Verdict
-**FEASIBLE — Medium difficulty**, for the modest goal of +5M VND/month (~$200 ≈ 30–40 Pro users).
+**FEASIBLE — Medium difficulty**.
 The goal is the *floor* of the market potential, not the ceiling. Success hinges on: (a) genuinely reliable execution, (b) a one-time seed launch, (c) keyword-optimized listing.
 
 ## 1. Market demand — STRONG
@@ -50,4 +50,4 @@ Live migration moment: OneTab v2 breakage + Toby pricing backlash = users active
 4. Pro delivers clear value (cloud sync) worth $5/mo.
 
 ## 8. Realistic timeline
-First paying users within weeks of launch; **5M VND/month within ~2–4 months** of a seeded launch. Not instant.
+First paying users within weeks of a seeded launch. Not instant.
