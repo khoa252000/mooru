@@ -25,7 +25,7 @@ update.
 
 ## Install
 
-**From the Chrome Web Store:** _coming soon._
+**From the Chrome Web Store:** [Mooru: Tab & Session Manager](https://chromewebstore.google.com/detail/mooru-tab-session-manager/lgechmbbmhkfpmcmnfmphcbnokcmfecd)
 
 **Load unpacked (development / manual install):**
 
